@@ -134,9 +134,7 @@ Place mysql-connector-java-8.0.33.jar in the lib/ folder
 
 # Compile (from src/ directory)
 javac -cp ".:../lib/mysql-connector-java-8.0.33.jar" *.java
-
-# Run (from project root)
-java -cp "src:lib/mysql-connector-java-8.0.33.jar" TravelBookingSystemDB
+java -cp ".;../lib/mysql-connector-java-8.0.33.jar" TravelBookingSystemDB
 
 🔍 Testing
 Register a new user
